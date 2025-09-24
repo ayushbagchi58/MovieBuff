@@ -1,0 +1,68 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "Sholay - A Timeless Classic",
+      "author": "Amitabh bacchan",
+      "release": 1975,
+      "content": "Sholay is more than just a film—it's a legendary tale that shaped the landscape of Indian cinema. Set in the rugged landscapes of the fictional village of Ramgarh, the story follows two ex-convicts, Jai and Veeru, who are hired by a retired police officer, Thakur Baldev Singh, to capture the dreaded bandit Gabbar Singh.At its heart, Sholay is a compelling narrative of friendship, justice, loyalty, and sacrifice. The chemistry between Jai and Veeru, their camaraderie, and their undying bond have become symbolic of true friendship in Indian storytelling.What sets Sholay apart is its seamless blend of action, drama, comedy, and romance, along with unforgettable characters like the eccentric Soorma Bhopali, the silent yet powerful Radha, and the ever-spirited Basanti. The dialogues and performances are legendary—etched into the collective memory of Indian audiences.Released in 1975, Sholay became a cultural phenomenon, breaking box office records and running in theatres for over five years. It remains one of the most celebrated films in Bollywood history and continues to inspire filmmakers and audiences across generations.",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/5/52/Sholay-poster.jpg"
+    },
+    {
+      "id": "2",
+      "title": "Dangal: Beyond Wrestling",
+      "author": "Rhea",
+      "release": 2016,
+      "content": "Dangal is a deeply inspiring and emotionally charged sports drama that transcends the wrestling mat to deliver a powerful message about gender equality, determination, and the unyielding spirit of a father’s belief in his daughters. Based on the real-life story of Mahavir Singh Phogat, a former wrestler who defied social norms to train his daughters Geeta and Babita in the male-dominated sport of wrestling, Dangal is both a tribute to India’s wrestling legacy and a bold statement on women empowerment. Set in rural Haryana, where girls are often discouraged from pursuing sports, Mahavir's unrelenting coaching, rigorous discipline, and emotional drive shape his daughters into champions. The film beautifully captures the struggles, resistance, and triumphs of a family fighting against stereotypes, society, and personal limitations. What makes Dangal unforgettable is not just its incredible performances, especially by Aamir Khan and the young cast, but its realistic portrayal of hard work, sacrifice, and patriotism. The climax, with Geeta's gold medal win, is both electrifying and deeply moving. Released in 2016, Dangal became one of the highest-grossing Indian films of all time, resonating with audiences worldwide and sparking conversations on sports, parenting, and female potential. It’s not just a sports movie—it’s a story of dreams, grit, and breaking barriers.",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/9/99/Dangal_Poster.jpg"
+    },
+    {
+      "id": "d2ed",
+      "title": "Pathaan",
+      "author": "Devesh",
+      "release": "2024",
+      "content": "“Pathaan,” the new Bollywood espionage action spectacular, opened wide this past weekend in the U.S., where it amassed an impressive tally of $9.5 million. That’s exactly what “RRR” made on its opening weekend in the U.S. close to a year ago — though, of course, that was before “RRR” went on to become a crossover cultural phenomenon, with a visibility and acclaim in the American media that Indian films seldom, if ever, attain.",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/c/c3/Pathaan_film_poster.jpg"
+    },
+    {
+      "id": "4",
+      "title": "3 Idiots: A Journey of Learning and Friendship",
+      "author": "Sneha",
+      "release": 2009,
+      "content": "3 Idiots is a thought-provoking comedy-drama that critiques the rigid and pressurizing Indian education system. The film follows three engineering students—Rancho, Farhan, and Raju—as they navigate academic pressure, parental expectations, and the pursuit of passion.Rancho, played by Aamir Khan, challenges conventional learning with his curious, inventive mind and inspires his friends to pursue what truly makes them happy. Packed with emotion, humor, and the unforgettable mantra “All is well,” the film delivers powerful messages about creativity, friendship, and success beyond grades.Adapted from Chetan Bhagat's novel, 3 Idiots became a cultural phenomenon, resonating with students and parents alike, and remains one of the most beloved Indian films globally.",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/d/df/3_idiots_poster.jpg"
+    },
+    {
+      "id": "6",
+      "title": "Dilwale Dulhania Le Jayenge",
+      "author": "Priya",
+      "release": 1995,
+      "content": "Dilwale Dulhania Le Jayenge (DDLJ) redefined romance for an entire generation. Centered around Raj and Simran, two young Indians living in London, the film explores love, tradition, and the clash between modern desires and cultural expectations. When Simran is set to marry a man of her father's choosing in India, Raj follows her, determined to win her family’s approval rather than elope—a radical narrative choice that emphasized respect over rebellion.Known for its beautiful Swiss backdrops, soulful music, and iconic dialogues like “Bade bade deshon mein aisi chhoti chhoti baatein hoti rehti hain,” DDLJ is a timeless celebration of love and familial values. It holds the record as one of the longest-running films in Indian cinema and remains a symbol of Bollywood’s golden era of romance.",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/8/80/Dilwale_Dulhania_Le_Jayenge_poster.jpg"
+    },
+    {
+      "id": "7",
+      "title": "Gully Boy: Voice of the Streets",
+      "author": "Aarav",
+      "release": 2019,
+      "content": "Gully Boy is an electrifying tribute to India’s underground rap scene, inspired by the real-life journeys of rappers Divine and Naezy. Set in the slums of Mumbai, it follows Murad, a young man with a gift for rhythm and rhyme, who rises against societal odds to find his voice through music.The film is a raw and poetic exploration of ambition, class divide, and creative rebellion. Murad’s evolution from a silent observer to a fearless performer is both personal and political, reflecting the struggles of countless marginalized youth. With powerful performances, especially by Ranveer Singh and Alia Bhatt, and a groundbreaking soundtrack, Gully Boy redefined musical storytelling in Bollywood.",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/0/07/Gully_Boy_poster.jpg"
+    },
+    {
+      "id": "8",
+      "title": "Queen: A Solo Journey",
+      "author": "Neha",
+      "release": 2014,
+      "content": "Queen is a heartwarming journey of self-discovery, independence, and empowerment. The story revolves around Rani Mehra, a shy Delhi girl whose fiancé calls off their wedding just days before the event. Devastated but determined, Rani decides to go on her planned honeymoon to Europe—alone.Through her adventures in Paris and Amsterdam, Rani breaks free from societal expectations and rediscovers her worth and strength. The film challenges gender stereotypes with humor, sensitivity, and an authentic portrayal of growth. Kangana Ranaut's standout performance earned widespread praise, and Queen became a feminist milestone in Indian cinema.",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/4/45/QueenMoviePoster7thMarch.jpg"
+    },
+    {
+      "id": "0fa2",
+      "title": "Paehfif",
+      "author": "Amitabh bacchan",
+      "release": "1975",
+      "content": "vgrigvciggegdieggdegdge",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/5/52/Sholay-poster.jpg"
+    }
+  ]
+}
