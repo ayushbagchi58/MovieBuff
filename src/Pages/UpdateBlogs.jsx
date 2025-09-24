@@ -2,7 +2,6 @@ import React, { useState, useEffect } from "react";
 import { useParams, useNavigate, Link } from "react-router-dom";
 import axios from "axios";
 import Swal from "sweetalert2";
-import "../Styles/Features.css";
 import baseUrl from "../API/Base_url";
 import { endPoint } from "../API/End_point";
 import "../Styles/features.css"
